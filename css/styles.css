@@ -287,8 +287,7 @@ p  { font-size: 0.95rem; color: #5a6d64; }
 }
 
 /* ============================================================
-   PÁGINA DE CONTACTO 
-   ============================================================ */
+   PÁGINA DE CONTACTO  */
 .page-header {
     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../img/banner/b19.jpg');
     background-size: cover;
