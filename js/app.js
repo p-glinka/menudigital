@@ -25,4 +25,15 @@ function mostrarProductos() {
     });
 }
 
+if (contenedorProductos) {
+    contenedorProductos.addEventListener("click", (e) => {
+        const boton = e.target.closest(".btn-card");
+        if (!boton) return;
+
+        const id = Number(boton.dataset.id);
+        agregarAlCarrito(id);
+    });
+}
+
 mostrarProductos();
+actualizarContador();
