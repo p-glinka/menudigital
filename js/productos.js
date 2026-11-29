@@ -1,5 +1,12 @@
 const productos = [
     {
+        id: 4,
+        categoria: "Ensaladas",
+        nombre: "Ensalada Griega",
+        precio: 14000,
+        imagen: "img/productos/ensalada1.webp"
+    },
+    {
         id: 1,
         categoria: "Bebidas",
         nombre: "Cerveza Artesanal Patagónica",

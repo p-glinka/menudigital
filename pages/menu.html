@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Menú Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <!-- Header Semántico -->
+    <header class="header">
+        <a href="../index.html" class="logo-link">
+            <img src="../img/otras/logo.png" alt="Logo Menu Digi" width="40" height="40">
+        </a>
+        <nav>
+            <ul class="navbar">
+                <li><a href="../index.html">INICIO</a></li>
+                <li><a href="menu.html" class="active">MENÚ</a></li>
+                <li><a href="tienda.html">PRODUCTOS</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
+                <li>
+                    <a href="carrito.html" aria-label="Ver Carrito">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span id="contador-carrito">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Encabezado -->
+        <section class="page-header">
+            <h2>Nuestra Carta</h2>
+            <p>Explorá todos nuestros platos elaborados en el momento.</p>
+        </section>
+
+        <!-- Filtros y Listado de Carta -->
+        <section class="section-productos section-p1">
+            <h2>Especialidades de la Casa</h2>
+            <p>Seleccioná una categoría para filtrar el menú</p>
+
+            <div class="filtros-menu">
+                <button type="button" class="btn-filtro active" data-categoria="Todos">Todos</button>
+                <button type="button" class="btn-filtro" data-categoria="Empanadas">Empanadas</button>
+                <button type="button" class="btn-filtro" data-categoria="Ensaladas">Ensaladas</button>
+                <button type="button" class="btn-filtro" data-categoria="Bebidas">Bebidas</button>
+            </div>
+
+            <div id="contenedor-menu" class="productos-container"></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section-p1">
+        <div class="col">
+            <h4>Contacto</h4>
+            <p><strong>Dirección:</strong> San Martin 3251, Claromeco</p>
+            <p><strong>Teléfono:</strong> +54 11 1234-5678</p>
+            <p><strong>Horario:</strong> 11:00 - 23:00, Lunes a Domingo</p>
+        </div>
+
+        <div class="col">
+            <h4>Navegación</h4>
+            <a href="../index.html">Inicio</a>
+            <a href="menu.html">Menú</a>
+            <a href="tienda.html">Productos</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+
+        <div class="col">
+            <h4>Medios de Pago</h4>
+            <p>Aceptamos tarjetas de crédito, débito y transferencias.</p>
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Menú Digital | Proyecto Front-End</p>
+        </div>
+    </footer>
+
+    <script src="../js/productos.js"></script>
+    <script src="../js/carrito.js"></script>
+    <script src="../js/menu.js"></script>
+</body>
+</html>

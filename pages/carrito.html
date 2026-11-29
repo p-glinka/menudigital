@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Menú Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="../index.html" class="logo-link">
+            <img src="../img/otras/logo.png" alt="Logo Menu Digi" width="40" height="40">
+        </a>
+        <nav>
+            <ul class="navbar">
+                <li><a href="../index.html">INICIO</a></li>
+                <li><a href="menu.html">MENÚ</a></li>
+                <li><a href="tienda.html">PRODUCTOS</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
+                <li>
+                    <a href="carrito.html" class="active" aria-label="Ver Carrito">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span id="contador-carrito">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="section-p1 carrito-pagina">
+        <div class="carrito-encabezado">
+            <h2>Tu Pedido</h2>
+            <p>Revisá los productos elegidos antes de enviar por WhatsApp.</p>
+        </div>
+
+        <div class="carrito-layout">
+            <section class="carrito-resumen" aria-label="Resumen de productos">
+                <div id="lista-carrito"></div>
+                <div class="carrito-total-box">
+                    <h3 id="total-carrito">Total: $0</h3>
+                </div>
+            </section>
+
+            <section class="carrito-envio" aria-label="Datos para el envío">
+                <h3>Datos de Entrega</h3>
+                <form id="form-pedido" class="contacto-form">
+                    <div class="campo-control">
+                        <label for="cliente-nombre">Tu nombre</label>
+                        <input type="text" id="cliente-nombre" required placeholder="Ej: Lucas Gómez">
+                    </div>
+
+                    <div class="campo-control">
+                        <label for="cliente-direccion">Dirección de entrega</label>
+                        <input type="text" id="cliente-direccion" required placeholder="Calle y altura">
+                    </div>
+
+                    <div class="campo-control">
+                        <label for="cliente-notas">Aclaraciones (opcional)</label>
+                        <textarea id="cliente-notas" rows="3" placeholder="Ej: sin sal, timbre 2B..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Enviar pedido por WhatsApp
+                    </button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer section-p1">
+        <div class="col">
+            <h4>Contacto</h4>
+            <p><strong>Dirección:</strong> San Martin 3251, Claromeco</p>
+            <p><strong>Teléfono:</strong> +54 11 1234-5678</p>
+        </div>
+        <div class="col">
+            <h4>Navegación</h4>
+            <a href="../index.html">Inicio</a>
+            <a href="menu.html">Menú</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Menú Digital | Proyecto Front-End</p>
+        </div>
+    </footer>
+
+    <script src="../js/carrito.js"></script>
+    <script src="../js/pedido.js"></script>
+</body>
+</html>

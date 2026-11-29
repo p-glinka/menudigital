@@ -37,3 +37,31 @@ if (contenedorProductos) {
 
 mostrarProductos();
 actualizarContador();
+
+const trackResenias = document.querySelector("#carrusel-track");
+const btnPrev = document.querySelector(".btn-carrusel.prev");
+const btnNext = document.querySelector(".btn-carrusel.next");
+
+if (trackResenias && btnPrev && btnNext) {
+    btnNext.addEventListener("click", () => {
+        const anchoTarjeta = trackResenias.clientWidth;
+        const llegoAlFinal = trackResenias.scrollLeft + anchoTarjeta >= trackResenias.scrollWidth - 5;
+
+        if (llegoAlFinal) {
+            trackResenias.scrollTo({ left: 0, behavior: "smooth" });
+        } else {
+            trackResenias.scrollBy({ left: anchoTarjeta, behavior: "smooth" });
+        }
+    });
+
+    btnPrev.addEventListener("click", () => {
+        const anchoTarjeta = trackResenias.clientWidth;
+        const estaAlInicio = trackResenias.scrollLeft <= 5;
+
+        if (estaAlInicio) {
+            trackResenias.scrollTo({ left: trackResenias.scrollWidth, behavior: "smooth" });
+        } else {
+            trackResenias.scrollBy({ left: -anchoTarjeta, behavior: "smooth" });
+        }
+    });
+}

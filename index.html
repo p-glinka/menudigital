@@ -59,59 +59,69 @@
             <button class="btn-banner">Ver Promociones</button>
         </section>
 
-        <!-- Sección Reseñas (Grid) -->
+       <!-- Sección Reseñas (Carrusel) -->
         <section class="section-resenias section-p1">
             <h2>Lo que dicen nuestros clientes</h2>
             <p>Opiniones reales de comensales satisfechos</p>
             
-            <div class="resenias-container">
-                <article class="resenia-card">
-                    <div class="resenia-estrellas">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p>"Excelente calidad y llegó en tiempo récord. Las empanadas estaban calientes y bien sazonadas. ¡Volveré a pedir!"</p>
-                    <div class="resenia-autor">
-                        <img src="img/people/1.png" alt="Laura M.">
-                        <div>
-                            <h5>Laura M.</h5>
-                            <span>Buenos Aires</span>
-                        </div>
-                    </div>
-                </article>
+            <div class="carrusel-resenias">
+                <button type="button" class="btn-carrusel prev" aria-label="Reseña anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
 
-                <article class="resenia-card">
-                    <div class="resenia-estrellas">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
-                    </div>
-                    <p>"Muy buena atención y la navegación del menú digital es súper intuitiva. La ensalada Caesar estuvo deliciosa."</p>
-                    <div class="resenia-autor">
-                        <img src="img/people/3.png" alt="Carlos R.">
-                        <div>
-                            <h5>Carlos R.</h5>
-                            <span>Córdoba</span>
+                <div class="resenias-container" id="carrusel-track">
+                    <article class="resenia-card">
+                        <div class="resenia-estrellas">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
                         </div>
-                    </div>
-                </article>
+                        <p>"Excelente calidad y llegó en tiempo récord. Las empanadas estaban calientes y bien sazonadas. ¡Volveré a pedir!"</p>
+                        <div class="resenia-autor">
+                            <img src="img/people/1.png" alt="Laura M.">
+                            <div>
+                                <h5>Laura M.</h5>
+                                <span>Buenos Aires</span>
+                            </div>
+                        </div>
+                    </article>
 
-                <article class="resenia-card">
-                    <div class="resenia-estrellas">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p>"Excelente variedad en la carta y precios acordes a la porción. Muy recomendable para pedir en reuniones."</p>
-                    <div class="resenia-autor">
-                        <img src="img/people/2.png" alt="Valentina S.">
-                        <div>
-                            <h5>Valentina S.</h5>
-                            <span>Rosario</span>
+                    <article class="resenia-card">
+                        <div class="resenia-estrellas">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
                         </div>
-                    </div>
-                </article>
+                        <p>"Muy buena atención y la navegación del menú digital es súper intuitiva. La ensalada Caesar estuvo deliciosa."</p>
+                        <div class="resenia-autor">
+                            <img src="img/people/3.png" alt="Carlos R.">
+                            <div>
+                                <h5>Carlos R.</h5>
+                                <span>Córdoba</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="resenia-card">
+                        <div class="resenia-estrellas">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Excelente variedad en la carta y precios acordes a la porción. Muy recomendable para pedir en reuniones."</p>
+                        <div class="resenia-autor">
+                            <img src="img/people/2.png" alt="Valentina S.">
+                            <div>
+                                <h5>Valentina S.</h5>
+                                <span>Rosario</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <button type="button" class="btn-carrusel next" aria-label="Siguiente reseña">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
             </div>
         </section>
 
